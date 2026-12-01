@@ -1,5 +1,8 @@
 # Auto-generated options enabling all lints.
 # Add these to your `analysis-options.yaml` file and tailor to fit!
+analyzer:
+    exclude:
+      - build/**
 linter:
     rules:
         - always_declare_return_types
